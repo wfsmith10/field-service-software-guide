@@ -1,0 +1,98 @@
+<!--{"title": "Housecall Pro Price by Trade: Standard vs Plumbing, HVAC & Electrical", "description": "Which trades see Housecall Pro's higher plumbing, HVAC and electrical price list vs standard pricing, cost per user for 1 to 15 seats, and feature differences.", "h1": "Housecall Pro price by trade: which trades see the higher list and what each seat costs", "nav_label": "Housecall Pro price by trade", "schema_type": "Article", "parent": "scheduling-invoicing-software", "affiliate": false, "updated": "2026-12-21"}-->
+<p><strong>Short answer:</strong> on Housecall Pro's pricing pages (fetched 2026-12-21), three trades — <strong>plumbing</strong>, <strong>HVAC</strong> and <strong>electrical</strong> — see a separate month-to-month price list: Basic $79 (1 user), Essentials $229 (1 user) or $299 (5 users, then $100 per extra user), and Max $349 (1 user) or $649 (8 users, then $75 per extra user). Every other trade we tested across 26 additional <code>?hcp_industry=</code> parameters — including mechanical contractor, appliance repair, garage door, roofing, commercial service, pool, pest control, handyman, cleaning and landscaping — returns the standard price list: Basic $59 billed annually or $79 monthly (1 user), Essentials $149 or $189 (5 users), and Max $299 or $329 (8 users, then $35 per extra user). Our arithmetic on those list prices shows two surprises: on the trade list, Essentials plus $100 extra seats stays cheaper than Max at 6, 7, 8 and 9 users (tying at 10 users at $799 and crossing over at 11); and for a solo shop that specifically wants the Sales proposal tool or Membership plans, 1-user Trade Essentials ($229) lists them below Standard Max ($299 annual / $329 monthly).</p>
+
+<p>Owners run into this gap when comparing quotes or reading forums. In <a href="https://www.reddit.com/r/WhichCRM/comments/1q6kk0t/house_call_pro_raised_prices_on_me_again_need/" rel="noopener">an r/WhichCRM thread on Housecall Pro price increases</a> and <a href="https://www.reddit.com/r/electricians/comments/1tglzkr/software_recommendations/" rel="noopener">an r/electricians software thread</a> (where a commenter quotes Housecall Pro at "$189+/mo", the standard month-to-month Essentials rate), readers quote different numbers for the same plan names. The top search results we checked on 2026-12-21 report the two price lists for HVAC, plumbing and electrical versus other trades. This page adds four things those summaries do not show: a live test of 29 <code>?hcp_industry=</code> parameters on <code>housecallpro.com/pricing/</code>, the feature differences between the standard and trade cards (including where Electrical's card differs from Plumbing and HVAC), the 6-to-11-user crossover between Trade Essentials and Trade Max, and per-user cost for crews of 1 to 15 on both lists. We have not used Housecall Pro. Every price and feature label below comes from Housecall Pro's own pricing pages fetched on 2026-12-21; all per-user, difference and crossover math is ours.</p>
+
+<h2>Which trades trigger the higher price list (29 URL parameters tested)</h2>
+<p>Housecall Pro's <a href="https://www.housecallpro.com/pricing/" rel="noopener">main pricing page</a> opens with a short industry quiz and uses a URL parameter (<code>?hcp_industry=</code>) along with a browser cookie (<code>hcp_pricing_plan_cached</code>) to choose which set of plan cards to display. That browser state explains why two contractors visiting <code>housecallpro.com/pricing/</code> can see different prices for plans with the same names. On 2026-12-21 we fetched the default <code>/pricing/</code> page and 29 <code>?hcp_industry=</code> parameter values directly, without cookies:</p>
+<table>
+ <caption>Live test of housecallpro.com/pricing/?hcp_industry= values (fetched 2026-12-21)</caption>
+ <thead><tr><th scope="col">Price list returned</th><th scope="col">URL parameters tested</th><th scope="col">Billing options shown</th></tr></thead>
+ <tbody>
+ <tr><th scope="row">Trade list (higher)</th><td><code>plumbing</code>, <code>hvac</code>, <code>electrical</code> (3 tested)</td><td>Month-to-month only (no annual discount shown on cards); separate Individual (1-user) and Teams prices on Essentials and Max</td></tr>
+ <tr><th scope="row">Standard list</th><td>No parameter (default), plus 26 slugs: <code>mechanical</code>, <code>mechanical-contractor</code>, <code>appliance</code>, <code>appliance-repair</code>, <code>garage-door</code>, <code>garage_door</code>, <code>roofing</code>, <code>commercial</code>, <code>commercial-service</code>, <code>pool</code>, <code>pool-service</code>, <code>pest-control</code>, <code>septic</code>, <code>water-treatment</code>, <code>air-duct-cleaning</code>, <code>restoration</code>, <code>carpet-cleaning</code>, <code>cleaning</code>, <code>handyman</code>, <code>landscaping</code>, <code>window-cleaning</code>, <code>pressure-washing</code>, <code>painting</code>, <code>locksmith</code>, <code>junk-removal</code>, <code>general-contracting</code></td><td>Annual and month-to-month toggle; one Teams price for Essentials (5 users) and Max (8 users)</td></tr>
+ </tbody>
+</table>
+<p>Notice that adjacent mechanical and home-system trades — including <code>mechanical-contractor</code>, <code>appliance-repair</code>, <code>garage-door</code>, <code>roofing</code>, <code>septic</code>, <code>water-treatment</code> and <code>commercial-service</code> — all returned the standard list on 2026-12-21. Only <code>plumbing</code>, <code>hvac</code> and <code>electrical</code> returned the trade list. What a business actually pays is set by Housecall Pro at signup or demo, not by a URL parameter alone, so treat these as the published list prices for each view.</p>
+
+<h2>Side-by-side plan cards: Standard vs Plumbing, HVAC and Electrical</h2>
+<p>From <a href="https://www.housecallpro.com/pricing/" rel="noopener">housecallpro.com/pricing</a> (default view) and <a href="https://www.housecallpro.com/pricing/?hcp_industry=plumbing" rel="noopener">?hcp_industry=plumbing</a>, <a href="https://www.housecallpro.com/pricing/?hcp_industry=hvac" rel="noopener">hvac</a> and <a href="https://www.housecallpro.com/pricing/?hcp_industry=electrical" rel="noopener">electrical</a> (all fetched 2026-12-21; USD per month before sales tax):</p>
+<table>
+ <caption>Published Housecall Pro plan cards by price list (fetched 2026-12-21; regular list prices)</caption>
+ <thead><tr><th scope="col">Plan</th><th scope="col">Standard (annual / monthly)</th><th scope="col">Standard seats &amp; extra user</th><th scope="col">Trade: Plumbing, HVAC, Electrical (monthly only)</th><th scope="col">Trade seats &amp; extra user</th></tr></thead>
+ <tbody>
+ <tr><th scope="row">Basic</th><td>$59 / $79</td><td>1 user included</td><td>$79</td><td>1 user</td></tr>
+ <tr><th scope="row">Essentials (Individual)</th><td>Not offered</td><td>—</td><td>$229</td><td>1 user</td></tr>
+ <tr><th scope="row">Essentials (Teams)</th><td>$149 / $189</td><td>5 users included (no extra-user rate listed)</td><td>$299</td><td>5 users included; "$100/mo per additional user"</td></tr>
+ <tr><th scope="row">Max (Individual)</th><td>Not offered</td><td>—</td><td>$349</td><td>1 user</td></tr>
+ <tr><th scope="row">Max (Teams)</th><td>$299 / $329</td><td>8 users included; "$35/mo per additional user"</td><td>$649</td><td>8 users included; "$75/mo per additional user"</td></tr>
+ </tbody>
+</table>
+<p>On 2026-12-21 both lists also displayed a "50% off for 3 months" introductory offer on month-to-month prices ($39.50 / $94.50 / $164.50 on Standard; $39.50 on Trade Basic, $114.50 / $149.50 on Trade Essentials, $174.50 / $324.50 on Trade Max). We use regular list prices throughout this page because the page does not state how long the offer runs. Both lists say every plan includes live phone and chat support, the mobile app, card processing rates "as low as 2.59%", offline viewing and financing access, with a 14-day free trial.</p>
+
+<h2>Cost per user for 1 to 15 seats: Standard vs Trade list</h2>
+<p>Our arithmetic from the regular list prices above, using the cheapest plan combination that covers each crew size on each list. On the Trade list, Essentials Teams ($299 for 5 users) lets you add seats at $100 each, so for 6 to 9 users Essentials plus extra seats is cheaper than jumping to Max ($649); at 10 users both cost $799; at 11 users Max becomes cheaper.</p>
+<table>
+ <caption>Cheapest Housecall Pro monthly total and per-user cost, 1 to 15 seats (our arithmetic from 2026-12-21 list prices)</caption>
+ <thead><tr><th scope="col">Users</th><th scope="col">Standard plan</th><th scope="col">Standard annual (per user)</th><th scope="col">Standard monthly (per user)</th><th scope="col">Trade plan (cheapest)</th><th scope="col">Trade monthly (per user)</th><th scope="col">Trade premium vs Standard (annual / monthly)</th></tr></thead>
+ <tbody>
+ <tr><th scope="row">1</th><td>Basic</td><td>$59 ($59.00)</td><td>$79 ($79.00)</td><td>Basic</td><td>$79 ($79.00)</td><td>+$20 / $0</td></tr>
+ <tr><th scope="row">2</th><td>Essentials</td><td>$149 ($74.50)</td><td>$189 ($94.50)</td><td>Essentials (Teams)</td><td>$299 ($149.50)</td><td>+$150 / +$110</td></tr>
+ <tr><th scope="row">3</th><td>Essentials</td><td>$149 ($49.67)</td><td>$189 ($63.00)</td><td>Essentials (Teams)</td><td>$299 ($99.67)</td><td>+$150 / +$110</td></tr>
+ <tr><th scope="row">4</th><td>Essentials</td><td>$149 ($37.25)</td><td>$189 ($47.25)</td><td>Essentials (Teams)</td><td>$299 ($74.75)</td><td>+$150 / +$110</td></tr>
+ <tr><th scope="row">5</th><td>Essentials</td><td>$149 ($29.80)</td><td>$189 ($37.80)</td><td>Essentials (Teams)</td><td>$299 ($59.80)</td><td>+$150 / +$110</td></tr>
+ <tr><th scope="row">6</th><td>Max</td><td>$299 ($49.83)</td><td>$329 ($54.83)</td><td>Essentials + 1</td><td>$399 ($66.50)</td><td>+$100 / +$70</td></tr>
+ <tr><th scope="row">7</th><td>Max</td><td>$299 ($42.71)</td><td>$329 ($47.00)</td><td>Essentials + 2</td><td>$499 ($71.29)</td><td>+$200 / +$170</td></tr>
+ <tr><th scope="row">8</th><td>Max</td><td>$299 ($37.38)</td><td>$329 ($41.13)</td><td>Essentials + 3</td><td>$599 ($74.88)</td><td>+$300 / +$270</td></tr>
+ <tr><th scope="row">9</th><td>Max + 1</td><td>$334 ($37.11)</td><td>$364 ($40.44)</td><td>Essentials + 4</td><td>$699 ($77.67)</td><td>+$365 / +$335</td></tr>
+ <tr><th scope="row">10</th><td>Max + 2</td><td>$369 ($36.90)</td><td>$399 ($39.90)</td><td>Essentials + 5 or Max + 2</td><td>$799 ($79.90)</td><td>+$430 / +$400</td></tr>
+ <tr><th scope="row">11</th><td>Max + 3</td><td>$404 ($36.73)</td><td>$434 ($39.45)</td><td>Max + 3</td><td>$874 ($79.45)</td><td>+$470 / +$440</td></tr>
+ <tr><th scope="row">12</th><td>Max + 4</td><td>$439 ($36.58)</td><td>$469 ($39.08)</td><td>Max + 4</td><td>$949 ($79.08)</td><td>+$510 / +$480</td></tr>
+ <tr><th scope="row">15</th><td>Max + 7</td><td>$544 ($36.27)</td><td>$574 ($38.27)</td><td>Max + 7</td><td>$1,174 ($78.27)</td><td>+$630 / +$600</td></tr>
+ </tbody>
+</table>
+<p>Two numbers stand out from our arithmetic. First, at 5 users (a full Essentials plan), a plumbing, HVAC or electrical shop pays $299 a month ($59.80 per user) — exactly double the Standard annual rate of $149 ($29.80 per user), or $1,800 more per year. Second, at 15 users, the trade list reaches $1,174 a month ($78.27 per user) versus $544 annual ($36.27 per user) on the standard list — a $630/month ($7,560/year) gap driven both by the higher Max base ($649 vs $299) and the extra-seat rate ($75 vs $35).</p>
+
+<h2>The 6-to-11-user Trade Essentials vs Trade Max crossover</h2>
+<p>Because the Trade Essentials card lists an extra-user price ("$100/mo per additional user") while the Standard Essentials card does not, plumbing, HVAC and electrical shops with 6 to 10 users have a choice that standard-list shops do not. On seat cost alone, our arithmetic shows Trade Essentials plus extra users beats Trade Max until the 11th user:</p>
+<table>
+ <caption>Trade list seat-cost comparison: Essentials ($299 + $100/extra) vs Max ($649 + $75/extra)</caption>
+ <thead><tr><th scope="col">Users</th><th scope="col">Trade Essentials total</th><th scope="col">Trade Max total</th><th scope="col">Savings by staying on Essentials (seat cost only)</th></tr></thead>
+ <tbody>
+ <tr><th scope="row">6</th><td>$399</td><td>$649</td><td>$250/mo</td></tr>
+ <tr><th scope="row">7</th><td>$499</td><td>$649</td><td>$150/mo</td></tr>
+ <tr><th scope="row">8</th><td>$599</td><td>$649</td><td>$50/mo</td></tr>
+ <tr><th scope="row">9</th><td>$699</td><td>$724</td><td>$25/mo</td></tr>
+ <tr><th scope="row">10</th><td>$799</td><td>$799</td><td>$0 (tie)</td></tr>
+ <tr><th scope="row">11</th><td>$899</td><td>$874</td><td>-$25/mo (Max is cheaper)</td></tr>
+ <tr><th scope="row">12</th><td>$999</td><td>$949</td><td>-$50/mo (Max is cheaper)</td></tr>
+ </tbody>
+</table>
+<p>At 10 users, Trade Max costs the exact same $799/month as Essentials plus 5 extra seats while adding Pipeline, Route optimization, Pricing insights, Open API access, a dedicated onboarding specialist and an account manager. At 6 or 7 users, upgrading to Max solely for seats adds $150 to $250 a month, so the upgrade only pays for itself on list price if you need those Max-only features.</p>
+
+<h2>Feature gates differ between the two lists — and Electrical differs from Plumbing and HVAC</h2>
+<p>The trade price list is not just the standard list with higher numbers. Comparing the bulleted "Key features" on the live plan cards fetched on 2026-12-21 shows that several features sit on different tiers — and that Electrical's Essentials card swaps two items compared with Plumbing and HVAC:</p>
+<table>
+ <caption>Where key features first appear on Housecall Pro's plan cards (fetched 2026-12-21)</caption>
+ <thead><tr><th scope="col">Feature (as named on card)</th><th scope="col">Standard card</th><th scope="col">Plumbing &amp; HVAC card</th><th scope="col">Electrical card</th></tr></thead>
+ <tbody>
+ <tr><th scope="row">Job costing</th><td>Basic ($59 / $79)</td><td>Essentials ($229 1u / $299 5u)</td><td>Essentials ($229 1u / $299 5u)</td></tr>
+ <tr><th scope="row">Sales proposal tool</th><td>Max ($299 / $329)</td><td>Essentials ($229 1u / $299 5u)</td><td>Essentials ($229 1u / $299 5u)</td></tr>
+ <tr><th scope="row">Membership plans / Recurring Service Plans</th><td>Max ($299 / $329)</td><td>Essentials ($229 1u / $299 5u)</td><td>Not listed on plan cards</td></tr>
+ <tr><th scope="row">Equipment tracking</th><td>Not listed on plan cards</td><td>Essentials ($229 1u / $299 5u)</td><td>Essentials ($229 1u / $299 5u)</td></tr>
+ <tr><th scope="row">Checklist automations &amp; Photo reports</th><td>Essentials ($149 / $189)</td><td>Not listed on plan cards</td><td>Essentials ($229 1u / $299 5u)</td></tr>
+ <tr><th scope="row">Commissions / Price book commissions</th><td>Essentials ($149 / $189)</td><td>Essentials ($229 1u / $299 5u)</td><td>Not listed on plan cards</td></tr>
+ <tr><th scope="row">Fee-free surcharging &amp; KPI reporting dashboard</th><td>Not listed on plan cards</td><td>Basic ($79)</td><td>Basic ($79)</td></tr>
+ <tr><th scope="row">Pipeline &amp; Pricing insights</th><td>Not listed on plan cards</td><td>Max ($349 1u / $649 8u)</td><td>Max ($349 1u / $649 8u)</td></tr>
+ </tbody>
+</table>
+<p>This feature-gate shift creates one counterintuitive case for solo operators. On the Standard list, "Sales proposal tool ($40/mo value)" and "Recurring Service Plans" are only listed on Max ($299/month billed annually, $329 month-to-month). On the Plumbing and HVAC Trade list, both "Sales proposal tool" and "Membership plans" are listed on Essentials — which offers a 1-user Individual tier at $229/month, $70/month less than Standard Max annual ($100/month less than Standard Max monthly). By contrast, a solo shop that only wants Job costing gets it on Standard Basic ($59 annual / $79 monthly), whereas on the Trade cards Job costing is not listed until Essentials ($229/month). Note that the plan cards are marketing summaries rather than exhaustive feature matrices; confirm any item that is not listed on a card with Housecall Pro before subscribing.</p>
+
+<h2>Sources</h2>
+<ul>
+ <li><a href="https://www.housecallpro.com/pricing/" rel="noopener">Housecall Pro pricing page (default / standard view)</a>, fetched 2026-12-21</li>
+ <li><a href="https://www.housecallpro.com/pricing/?hcp_industry=plumbing" rel="noopener">Housecall Pro pricing — Plumbing view</a>, <a href="https://www.housecallpro.com/pricing/?hcp_industry=hvac" rel="noopener">HVAC view</a>, and <a href="https://www.housecallpro.com/pricing/?hcp_industry=electrical" rel="noopener">Electrical view</a>, plus 26 additional <code>?hcp_industry=</code> parameter checks, all fetched 2026-12-21</li>
+ <li>Demand examples: <a href="https://www.reddit.com/r/WhichCRM/comments/1q6kk0t/house_call_pro_raised_prices_on_me_again_need/" rel="noopener">r/WhichCRM thread on Housecall Pro price increases</a> and <a href="https://www.reddit.com/r/electricians/comments/1tglzkr/software_recommendations/" rel="noopener">r/electricians software thread</a> (found through web search; listed as evidence of the question, not as a source for any number)</li>
+</ul>
+
+<p>Related: <a href="{{base}}/scheduling-invoicing-software/">all comparisons</a> · <a href="{{base}}/housecall-pro-plans-compared/">Housecall Pro plans compared</a> · <a href="{{base}}/housecall-pro-price-history/">Housecall Pro price history</a> · <a href="{{base}}/software-for-plumbers/">software for plumbers</a> · <a href="{{base}}/software-for-electricians/">software for electricians</a> · <a href="{{base}}/jobber-vs-housecall-pro-true-cost/">Jobber vs Housecall Pro cost</a> · <a href="{{base}}/field-service-software-cost-calculator/">true-cost calculator</a></p>
